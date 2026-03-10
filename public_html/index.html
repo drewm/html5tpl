@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<title>HTML5 Template</title>
+	<style type="text/css">
+
+		html {
+			border: 10px solid rgba(0,0,0,0.1);
+		}
+
+		body {
+			font-family: Georgia, serif; 
+			font-size: 100%;
+			background-color: #fff;
+			margin: 0;
+			padding: 0 1em;
+		}
+
+		.disabled {
+			display: none;
+		}
+
+		hr {
+			margin: 2em 0 1em 0;
+			border: 0;
+			border-top: 1px solid rgba(0,0,0,0.1);
+		}
+		
+	</style>
+</head>
+<body>
+	<h1>HTML5 Template</h1>
+	<p>This is my basic HTML5 template, boilerplate, starter page, or whatever you like to call it. It has no features.</p>
+<code><pre>
+&lt;!doctype html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+	&lt;meta charset="utf-8"&gt;
+	&lt;title&gt;&lt;/title&gt;<span class="css disabled">
+	&lt;link rel="stylesheet" href=""&gt;</span><span class="js disabled">
+	&lt;script src="" async&gt;&lt;/script&gt;</span>
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre></code>
+
+<h2>But I want features!</h2>
+
+<p>You monster! Ok, try these.</p>
+
+<form method="get" action="/" class="disabled">
+	<p><label><input type="checkbox" name="css" value="1" id="css" /> I might use some CSS</label></p>
+	<p><label><input type="checkbox" name="js" value="1" id="js" /> I might use some JavaScript</label></p>
+</form>
+
+<hr />
+
+<p><small>Feature complete, Dec 2012. <a href="http://twitter.com/drewm/">@drewm</a></small></p>
+
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.8.3/jquery.min.js"></script>
+<script>
+	jQuery(function($){
+		$('input').on('click', function(){
+			$('.'+$(this).attr('name')).toggleClass('disabled');
+		});
+		$('form.disabled').removeClass('disabled');
+	});
+</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+  ga('create', 'UA-54851679-1', 'auto');
+  ga('send', 'pageview');
+</script>
+</body>
+</html>
